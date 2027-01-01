@@ -1,0 +1,9 @@
+{
+  "ts": "2027-01-01T20:13:14+00:00",
+  "source": "heartbeat-pulse-tracker",
+  "metrics": {
+    "uptimePulse": 60,
+    "loadAvgLite": 0.41
+  },
+  "hash": "3bacb8a2d8698c8c8d5f64116611f403d79272714d8542807bf4a7200b01f2e4"
+}
